@@ -1,8 +1,8 @@
 # Apple Notes Semantic Search
 
-![A magnet lifts three related notes out of a heap of paper](https://raw.githubusercontent.com/trieloff/apple-notes-semantic-search/main/docs/hero.webp)
+[![96% Vibe_Coded](https://img.shields.io/badge/96%25-Vibe_Coded-ff69b4?style=for-the-badge&logo=claude&logoColor=white)](https://github.com/ai-ecoverse/vibe-coded-badge-action)
 
-[![100% Vibe_Coded](https://img.shields.io/badge/100%25-Vibe_Coded-ff69b4?style=for-the-badge&logo=claude&logoColor=white)](https://github.com)
+![A magnet lifts three related notes out of a heap of paper](https://raw.githubusercontent.com/trieloff/apple-notes-semantic-search/main/docs/hero.webp)
 
 A collection of shell scripts that add semantic search capabilities to Apple Notes using local AI models and embeddings for privacy-focused note management.
 
@@ -197,7 +197,6 @@ The MCP server is fully compatible with OpenAI's ChatGPT Deep Research feature. 
 - **Cursor**: Configure the MCP command to run `memories-mcp.sh`.
 - **GitHub Co-Pilot**: Enable the experimental MCP endpoint and set it to `./memories-mcp.sh`.
 - **OpenAI ChatGPT**: Use Deep Research mode with a configured MCP server endpoint.
-
 
 ## Troubleshooting
 
